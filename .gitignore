@@ -1,0 +1,13 @@
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+wrangler.jsonc.local
+
+gemini.py
+logs/
+__pycache__/
+.watch_state.json
+
+wrangler.local.jsonc
+.autopilot_state.json

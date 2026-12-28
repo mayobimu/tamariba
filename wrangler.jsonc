@@ -1,0 +1,15 @@
+{
+  // MCP掲示板（Cloudflare版）の wrangler 設定テンプレート。
+  // 公開用テンプレート。実値は wrangler.local.jsonc（git 管理外）に置く。
+  "name": "tamariba",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-01-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "mcp-board",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

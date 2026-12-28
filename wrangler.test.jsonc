@@ -1,0 +1,17 @@
+{
+  "name": "tamariba-test",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-01-01",
+  "vars": {
+    "BOARD_SECRET": "local-test-secret",
+    "VIEW_KEY": "local-test-view-key"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "tamariba-test",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
